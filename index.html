@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mongy Builds — My 2026 Archive</title><style>body{font-family:system-ui;background:#0f172a;color:#e2e8f0;margin:0;padding:24px}main{max-width:860px;margin:auto}h1{font-size:42px}.card{background:#1e293b;border-radius:16px;padding:20px;margin:16px 0}a{color:#38bdf8}input{width:100%;padding:12px;border-radius:10px;border:0}button{padding:10px 14px;border-radius:10px;border:0;background:#38bdf8;font-weight:700;cursor:pointer}</style></head><body><main><h1>My 2026 Archive 🙏</h1><p>Built small, tested before publishing, clean traffic only. Faith first, caregiving always.</p><input id="q" placeholder="Search my 2026 projects..." oninput="filterCards()"><div id="cards"></div><p id="count"></p></main><script>
+const items=[
+{t:"Cozy Critters Coloring Book",d:"18 bold & easy designs published on Amazon KDP, $7.99.",u:"https://a.co/d/01Qpd4fU",m:"Dec 2026"},
+{t:"Cloud Hopper",d:"Browser jumping game with a plane, coins, Adsterra + Monetag.",u:"https://cloud-hopper-play.netlify.app/",m:"Dec 2026"},
+{t:"Deer Hunter",d:"60-second browser hunting game, doe penalty, golden buck bonus.",u:"https://deer-hunter-play.netlify.app/",m:"Dec 2026"},
+{t:"Celeb Daily News",d:"Celebrity news blog, picture atop every post, Monetag + Adsterra + AdSense review.",u:"https://celebdailynewshub.blogspot.com",m:"2026"},
+{t:"New Year Wishes 2027",d:"Shareable wish page with your name in the link, 6 animation styles.",u:"https://newyearwishes-2027.netlify.app/",m:"Dec 2026"},
+{t:"Daily Steals",d:"Beauty deals page for TikTok Shop finds.",u:"https://daily-steals.netlify.app/",m:"2026"},
+{t:"Wholesale Pipeline",d:"335 tracked deals, 0 contracts yet — first assignment is the 2027 goal.",u:"https://dev.to/mongybuilds",m:"2026"},
+{t:"Matthew 4:4 Verse Page",d:"Man shall not live on bread alone.",u:"https://matthew-4-4-verse.netlify.app/",m:"Dec 2026"}];
+function render(list){document.getElementById('cards').innerHTML=list.map(i=>`<section class="card"><small>${i.m}</small><h2>${i.t}</h2><p>${i.d}</p><a href="${i.u}" target="_blank" rel="noopener">Open project</a></section>`).join('');document.getElementById('count').textContent=list.length+' projects in my 2026 archive';}
+function filterCards(){const q=document.getElementById('q').value.toLowerCase();render(items.filter(i=>(i.t+i.d).toLowerCase().includes(q)));}
+render(items);
+</script><script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/c9bc947826cbea2e64332f08502bc91e"></script><div id="container-c9bc947826cbea2e64332f08502bc91e"></div><script data-cfasync="false" src="https://bauval.org/14/3c0ea76c7dc0b745de0c09adee957f2d"></script></body></html>
